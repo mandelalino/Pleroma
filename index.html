@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLEROMA | التنمية والاستجابة الإنسانية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="pleroma.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">PLEROMA</div>
+            <ul class="nav-links">
+                <li><a href="#about">الرؤية</a></li>
+                <li><a href="#sectors">القطاعات</a></li>
+                <li><a href="#ethics">المعايير الأخلاقية</a></li>
+                <li><a href="#report" class="btn-cta">رصد ميداني</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-flex">
+            <div class="hero-text">
+                <h1>تمكين المجتمعات، صناعة الأثر</h1>
+                <p>منظومة PLEROMA هي منصة تنموية تهدف إلى سد الفجوات في المناطق الهشة عبر استجابة مبنية على البيانات ومعايير الجودة العالمية.</p>
+                <div class="btns">
+                    <a href="#sectors" class="btn-filled">برامجنا التنموية</a>
+                    <a href="#ethics" class="btn-outline">ميثاق العمل</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-box"><h2>15k+</h2><p>مستفيد نشط</p></div>
+                <div class="stat-box"><h2>100%</h2><p>شفافية مالية</p></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="sectors" class="sectors">
+        <div class="container">
+            <h2 class="section-title">محاور التدخل الاستراتيجي</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-apple-alt"></i>
+                    <h3>سيادة الغذاء</h3>
+                    <p>دعم سلاسل الإمداد المحلية لضمان وصول الاحتياجات الغذائية للفئات الأكثر احتياجاً.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>الاستدامة الاقتصادية</h3>
+                    <p>تحويل الأسر المستهلكة إلى وحدات منتجة عبر التمويل الأصغر والتدريب المهني.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>العدالة الصحية</h3>
+                    <p>توفير الرعاية الطبية الأولية والأدوية الأساسية في المناطق ذات الوصول المحدود.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>التمكين المعرفي</h3>
+                    <p>رعاية الطلاب المتميزين وتوفير بيئة تعليمية تضمن استمرارية التحصيل الأكاديمي.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ethics" class="ethics-section">
+        <div class="container">
+            <h2 class="section-title">ميثاقنا الأخلاقي ومعايير العمل</h2>
+            <div class="ethics-grid">
+                <div class="eth-item">
+                    <h4><i class="fas fa-user-shield"></i> صون الكرامة</h4>
+                    <p>نلتزم بتقديم خدماتنا لجميع البشر دون تمييز، مع ضمان الخصوصية التامة لبيانات المستفيدين وحفظ كرامتهم الإنسانية.</p>
+                </div>
+                <div class="eth-item">
+                    <h4><i class="fas fa-search-dollar"></i> الحوكمة والشفافية</h4>
+                    <p>تخضع كافة الموارد المالية لرقابة صارمة وتقارير أداء دورية منشورة لضمان وصول الدعم إلى وجهته الصحيحة.</p>
+                </div>
+                <div class="eth-item">
+                    <h4><i class="fas fa-handshake"></i> المشاركة المجتمعية</h4>
+                    <p>نؤمن بأن المجتمع هو شريك في التخطيط وليس مجرد متلقٍ للخدمة، لذا نعتمد على القيادات المحلية في اتخاذ القرار.</p>
+                </div>
+                <div class="eth-item">
+                    <h4><i class="fas fa-leaf"></i> الاستدامة البيئية</h4>
+                    <p>كافة مشاريعنا الميدانية مصممة لتكون صديقة للبيئة وتراعي الحفاظ على الموارد الطبيعية للأجيال القادمة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="report" class="report-area">
+        <div class="container">
+            <div class="report-wrapper">
+                <div class="report-info">
+                    <h2>بوابة الرصد الميداني</h2>
+                    <p>نحن نعتمد على مساهمتكم في تحديد الأولويات. إذا كنت تمتلك بيانات موثقة عن منطقة تحتاج لتدخل، يرجى تزويدنا بالتفاصيل.</p>
+                </div>
+                <form id="pleromaForm" class="report-form">
+                    <input type="text" placeholder="المنطقة أو الحي الجغرافي" required>
+                    <select required>
+                        <option value="">تصنيف الحالة</option>
+                        <option value="emergency">حالة طارئة (إغاثة)</option>
+                        <option value="development">حالة تنموية (تمكين)</option>
+                        <option value="medical">حالة صحية حرجة</option>
+                    </select>
+                    <textarea placeholder="وصف موجز للاحتياج الفعلي..."></textarea>
+                    <div class="privacy-note">
+                        <input type="checkbox" required id="privacy">
+                        <label for="privacy">أوافق على معالجة البيانات وفقاً لسياسة الخصوصية المتبعة في Pleroma.</label>
+                    </div>
+                    <button type="submit">إرسال التقرير للمراجعة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">PLEROMA</div>
+            <p>&copy; 2026 جميع الحقوق محفوظة - منظومة التنمية الشاملة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

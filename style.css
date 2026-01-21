@@ -1,0 +1,51 @@
+:root {
+    --main-color: #0d2b2b; /* أخضر غامق - يوحي بالثبات والنمو */
+    --accent-color: #d4a373; /* لون ترابي - يوحي بالصلة بالأرض والإنسان */
+    --light-bg: #fdfaf5;
+    --text-color: #333;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--light-bg); color: var(--text-color); line-height: 1.6; }
+.container { width: 85%; margin: auto; }
+
+/* Navbar */
+.navbar { background: white; padding: 20px 0; border-bottom: 2px solid #eee; position: sticky; top:0; z-index: 1000; }
+.nav-container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.8rem; font-weight: 800; color: var(--main-color); letter-spacing: 2px; }
+.nav-links { list-style: none; display: flex; gap: 25px; align-items: center; }
+.nav-links a { text-decoration: none; color: var(--text-color); font-weight: 600; }
+.btn-cta { background: var(--main-color); color: white !important; padding: 10px 25px; border-radius: 5px; }
+
+/* Hero */
+.hero { background: var(--main-color); color: white; padding: 100px 0; }
+.hero-flex { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
+.hero-text h1 { font-size: 3.2rem; margin-bottom: 20px; }
+.hero-stats { display: flex; gap: 20px; }
+.stat-box { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center; min-width: 140px; }
+.btns { margin-top: 30px; display: flex; gap: 15px; }
+.btn-filled { background: var(--accent-color); color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; }
+.btn-outline { border: 1px solid white; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; }
+
+/* Sectors */
+.sectors { padding: 80px 0; }
+.section-title { text-align: center; margin-bottom: 50px; font-size: 2.2rem; color: var(--main-color); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+.card { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+.card i { font-size: 2.5rem; color: var(--accent-color); margin-bottom: 20px; }
+
+/* Ethics Section */
+.ethics-section { background: #f4f1ea; padding: 80px 0; }
+.ethics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.eth-item h4 { color: var(--main-color); font-size: 1.3rem; margin-bottom: 10px; }
+.eth-item i { color: var(--accent-color); margin-left: 10px; }
+
+/* Form Area */
+.report-area { padding: 80px 0; }
+.report-wrapper { display: flex; gap: 60px; }
+.report-form { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); flex: 1; }
+input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; }
+.privacy-note { font-size: 0.85rem; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.report-form button { width: 100%; padding: 15px; background: var(--main-color); color: white; border: none; border-radius: 5px; cursor: pointer; }
+
+footer { background: #eee; padding: 40px 0; text-align: center; }
